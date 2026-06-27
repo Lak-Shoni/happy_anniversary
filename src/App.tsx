@@ -4,7 +4,7 @@ import AuthGate from "@/components/AuthGate";
 import { LoveLetter } from "@/components/LoveLetter";
 import { Timeline } from "@/components/Timeline";
 import Gallery from "@/components/Gallery";
-import { Countdown } from "@/components/Countdown";
+// import { Countdown } from "@/components/Countdown";
 import MusicPlayer from "@/components/MusicPlayer";
 import { useState } from "react";
 import OpeningScreen from "@/components/OpeningScreen";
